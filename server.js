@@ -391,7 +391,7 @@ app.listen(PORT, () => console.log(`✅ Servidor activo en puerto ${PORT}`));
 // ==== Auto-ping para mantener activo el backend y refrescar la propia URL cada 3 minutos ====
 setInterval(async () => {
   try {
-    const res = await fetch("https://servitrico1.onrender.com");
+    const res = await fetch("https://servertricos.onrender.com");
     const text = await res.text();
     console.log("🔁 Auto-ping realizado:", text);
   } catch (error) {
